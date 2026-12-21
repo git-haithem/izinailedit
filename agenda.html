@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>Agenda | izinailedit</title><link rel="icon" href="img/icona.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="img/icona-180.png"><meta name="apple-mobile-web-app-title" content="Agenda Izi"><link rel="stylesheet" href="stile.css">
+</head>
+<body class="ag">
+<p class="prova" data-prova hidden>Agenda in prova con dati finti.</p>
+<header class="testa"><a class="logo" href="index.html"><img src="img/logo-scuro.svg" alt="izinailedit" width="270" height="31"></a><button class="link resta" id="ricarica" type="button">Aggiorna</button></header>
+<main class="pagina"><h1>Agenda</h1>
+<div class="errore" id="errore" role="alert" hidden></div>
+<div id="tutto" hidden>
+<h2>Da approvare</h2><div id="attesa"></div>
+<h2>I tuoi orari</h2>
+<div class="due" style="margin-bottom:44px"><div class="carta"><div id="cal"></div><div class="legenda"><span><i style="background:#d5d0c8"></i>Aperto</span><span><i style="width:7px;height:7px;border-radius:50%;background:#6b6653"></i>Ha appuntamenti</span></div></div>
+<div class="carta" id="giorno"></div></div>
+<h2>Prossimi appuntamenti</h2><div id="ok"></div>
+</div>
+<p class="attendi" id="attendi">Carico l’agenda…</p>
+</main>
+<script src="config.js"></script><script src="prova.js"></script><script src="comune.js"></script><script src="agenda.js"></script>
+</body></html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>izinailedit | Unghie, listino e prenotazioni</title>
+<meta name="description" content="Ricostruzione dual e Gel X, refill e semipermanente. Guarda i prezzi e prenota il tuo appuntamento online.">
+<meta property="og:title" content="izinailedit"><meta property="og:description" content="Unghie nuove? Facile, anzi izi. Prenota online.">
+<meta property="og:image" content="https://git-haithem.github.io/izinailedit/img/anteprima.jpg"><meta name="theme-color" content="#d5d2cd">
+<link rel="icon" href="img/icona.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="img/icona-180.png"><link rel="stylesheet" href="stile.css">
+</head>
+<body>
+<p class="prova" data-prova hidden>Sito in prova: le prenotazioni non sono ancora attive.</p>
+<div class="pelle">
+<header class="testa"><a class="logo" href="index.html"><img src="img/logo-scuro.svg" alt="izinailedit" width="270" height="31"></a><a href="#listino">Listino</a><a href="#lavori">Lavori</a><a data-instagram href="#">Instagram</a><a class="btn piccolo" href="prenota.html">Prenota</a></header>
+<main class="apri"><div><h1>Unghie nuove?<br>Facile, anzi izi.</h1><p>Ricostruzione, Gel X e semipermanente. Scegli cosa fare, trova l’orario che ti va e manda la richiesta.</p><div class="azioni"><a class="btn" href="prenota.html">Prenota il tuo appuntamento</a><a class="link" href="#listino">Guarda i prezzi</a></div></div>
+<div class="foto"><img class="mani" src="img/mani.jpg" alt="Mani con unghie a mandorla effetto cat eye color bronzo" width="1210" height="1430"><img class="gel" src="img/gel.webp" alt="" width="900" height="915"></div></main>
+</div>
+<section class="listino" id="listino"><div class="dentro" style="isolation:isolate"><img class="gel" src="img/gel.webp" alt="" loading="lazy" width="900" height="915"><h2>Listino</h2><ul class="righe" id="righe"></ul></div></section>
+<section class="pelle lavori" id="lavori"><div class="dentro">
+<div class="capo"><h2>Ultimi lavori</h2><a class="link" data-instagram href="#">@izinailedit su Instagram</a></div>
+<ul class="foto6">
+<li><img loading="lazy" src="img/bianco-leopardo.jpg" alt="Unghie bianche con decori zebrati e leopardati" width="800" height="1000"></li>
+<li><img loading="lazy" src="img/cat-eye.jpg" alt="Unghie a mandorla effetto cat eye" width="800" height="1000"></li>
+<li><img loading="lazy" src="img/zebra.jpg" alt="French con punta zebrata in bianco e nero" width="800" height="1000"></li>
+<li><img loading="lazy" src="img/french-bordeaux.jpg" alt="French a mandorla con punta bordeaux" width="800" height="1000"></li>
+<li><img loading="lazy" src="img/tartan.jpg" alt="French rosa con decoro tartan" width="800" height="1000"></li>
+<li><img loading="lazy" src="img/bianco-decori.jpg" alt="Mano con unghie bianche e decori marroni" width="800" height="1000"></li>
+</ul>
+<ol class="come"><li><h3>1. Scegli</h3>Il servizio dal listino, il giorno e l’ora tra quelli liberi.</li><li><h3>2. Racconta</h3>Hai un’idea? Scrivila nelle note e allega la foto.</li><li><h3>3. Aspetta l’ok</h3>Ti arriva un’email appena l’appuntamento è confermato.</li><li><a class="btn" href="prenota.html">Prenota</a></li></ol>
+</div></section>
+<footer><span><img src="img/logo-chiaro.svg" alt="izinailedit" width="220" height="25"></span><a data-instagram href="#">Instagram</a><a data-whatsapp href="#">WhatsApp</a><a href="privacy.html">Privacy</a></footer>
+<script src="config.js"></script><script src="prova.js"></script><script src="comune.js"></script>
+<script>
+document.getElementById('righe').innerHTML = IZI.SERVIZI.map(s => `<li><a href="prenota.html?s=${s.id}" aria-label="Prenota ${s.nome}, ${s.prezzo} euro, ${U.durata(s.minuti)}"><span><b>${s.nome}</b><small>${U.durata(s.minuti)}</small></span><strong>${s.prezzo} €</strong><i aria-hidden="true">+</i></a></li>`).join('');
+</script>
+</body></html>

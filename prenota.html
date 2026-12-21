@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prenota | izinailedit</title><meta name="description" content="Scegli il servizio, il giorno e l’ora e manda la tua richiesta.">
+<meta name="theme-color" content="#e6e3df"><link rel="icon" href="img/icona.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="img/icona-180.png"><link rel="stylesheet" href="stile.css">
+</head>
+<body class="pren" data-passo="1">
+<div id="modulo">
+<p class="prova" data-prova hidden>Sito in prova: puoi provare tutto, ma la richiesta non parte davvero.</p>
+<header class="testa"><a class="logo" href="index.html"><img src="img/logo-scuro.svg" alt="izinailedit, torna alla home" width="270" height="31"></a><a href="index.html#listino">Listino</a><a href="index.html#lavori">Lavori</a><a data-instagram href="#">Instagram</a></header>
+<form class="pagina" id="form" novalidate>
+<button type="button" class="link indietro" id="indietro">‹ Indietro</button>
+<h1 id="titolo" tabindex="-1">Prenota</h1>
+<div class="tre">
+<fieldset class="passo p1" id="servizi"><legend>Cosa facciamo?</legend></fieldset>
+<div class="passo p2"><div class="carta"><div id="cal"></div><div class="legenda"><span><i style="background:#d5d0c8"></i>Libero</span><span><i style="background:var(--cat)"></i>Scelto da te</span></div><div class="ore" id="ore" aria-live="polite"></div></div></div>
+<fieldset class="passo p3 riepilogo"><legend>Il tuo appuntamento</legend><div class="scelta" id="scelta"></div>
+<label class="campo"><span>Nome e cognome</span><input name="nome" autocomplete="name" maxlength="80" required></label>
+<label class="campo"><span>Telefono</span><input name="telefono" type="tel" autocomplete="tel" maxlength="25" required></label>
+<label class="campo"><span>Email</span><input name="email" type="email" autocomplete="email" maxlength="120" required></label>
+<label class="campo"><span>Note, se servono</span><textarea name="note" rows="2" maxlength="600"></textarea></label>
+<label class="allega"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="22" height="18" rx="4"/><circle cx="9" cy="10.5" r="2"/><path d="m4 20 6-5 4 3 5-6 5 6"/></svg><span>Aggiungi una foto<small>La tua idea o uno screenshot, fino a 3</small></span><input type="file" id="file" accept="image/*" multiple></label>
+<div class="mini" id="mini"></div>
+<input class="miele" name="sito" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="totale"><span>Prezzo</span><b id="prezzo"></b></div>
+<div class="errore" id="errore" role="alert" hidden></div>
+<button class="btn bianco" id="invia">Invia la richiesta</button>
+<p class="nota">L’appuntamento vale quando ti arriva l’email di conferma. Usiamo i tuoi dati solo per gestirlo: <a href="privacy.html" target="_blank">privacy</a>.</p>
+</fieldset>
+</div></form>
+<div class="barra"><span id="barra"></span><button type="button" class="btn" id="avanti">Scegli l’orario</button></div>
+</div>
+<main class="fatto" id="fatto" hidden><img class="logo" src="img/logo-chiaro.svg" alt="izinailedit" width="220" height="25"><img class="gel" src="img/gel.webp" alt="" width="900" height="915"><h1 tabindex="-1" id="fattoTitolo">Richiesta inviata!</h1><p id="fattoTesto"></p><p>Ora manca solo l’ok: ti arriva un’email appena l’appuntamento è confermato. Se non la vedi, controlla nello spam.</p><div class="azioni"><a class="btn bianco" href="index.html">Torna alla home</a></div></main>
+<script src="config.js"></script><script src="prova.js"></script><script src="comune.js"></script><script src="prenota.js"></script>
+</body></html>

@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /agenda.html
+Disallow: /google/
+
+Sitemap: https://izinailed.it/sitemap.xml

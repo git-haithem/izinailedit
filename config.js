@@ -1,7 +1,7 @@
 /* Le impostazioni del sito. Cambia solo i testi tra apici. */
 window.IZI = {
   // Indirizzo dello script Google (finisce con /exec). Finché è vuoto il sito resta in prova.
-  API: '',
+  API: 'https://script.google.com/macros/s/AKfycbxPpxti-Umkc_eXzsQV-BLMpbF0e7VMAez2vEF-63AQ3D4CQr6nMChKtnLCkHZ8f899/exec',
 
   EMAIL: 'izinailedit@gmail.com',
   INSTAGRAM: 'https://www.instagram.com/izinailedit',

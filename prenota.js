@@ -3,13 +3,13 @@
   const st = { servizio: null, giorno: null, ora: null, foto: [] };
   let liberi = null, caricaErr = false;
 
-  $('servizi').insertAdjacentHTML('beforeend', S.map(s => `<label class="serv"><input type="radio" name="servizio" value="${s.id}"><i aria-hidden="true"></i><span><b>${s.nome}</b><small>${U.durata(s.minuti)}</small></span><strong>${s.prezzo} €</strong></label>`).join(''));
+  $('servizi').insertAdjacentHTML('beforeend', S.map(s => `<label class="serv"><input type="radio" name="servizio" value="${s.id}"><i aria-hidden="true"></i><span><b>${s.nome.replace("Gel X", "Gel&nbsp;X")}</b><small>${U.durata(s.minuti)}</small></span><strong>${s.prezzo} €</strong></label>`).join(''));
 
   const inizi = k => st.servizio && liberi ? U.inizi(liberi[k], st.servizio.minuti) : [];
   const cal = U.calendario($('cal'), {
     mesi: 2,
     stato: k => { const ok = inizi(k).length > 0; return { attivo: ok, classe: k === st.giorno ? 'libero scelto' : ok ? 'libero' : '', nota: ok ? 'libero' : 'non disponibile' }; },
-    scegli: k => { st.giorno = k; st.ora = null; aggiorna(); }
+    scegli: k => { st.giorno = k; st.ora = null; aggiorna(); if (innerWidth < 761) setTimeout(() => $('ore').scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }), 60); }
   });
 
   function aggiorna() {

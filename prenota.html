@@ -10,11 +10,11 @@
 <p class="prova" data-prova hidden>Sito in prova: puoi provare tutto, ma la richiesta non parte davvero.</p>
 <header class="testa"><a class="logo" href="index.html"><img src="img/logo-scuro.svg" alt="izinailedit, torna alla home" width="270" height="31"></a><a href="index.html#listino">Listino</a><a href="index.html#lavori">Lavori</a><a data-instagram href="#">Instagram</a></header>
 <form class="pagina" id="form" novalidate>
-<button type="button" class="link indietro" id="indietro">‹ Indietro</button>
+<div class="guida"><button type="button" class="link indietro" id="indietro">‹ Indietro</button><div aria-hidden="true"><i></i><i></i><i></i></div></div>
 <h1 id="titolo" tabindex="-1">Prenota</h1>
 <div class="tre">
 <fieldset class="passo p1" id="servizi"><legend>Cosa facciamo?</legend></fieldset>
-<div class="passo p2"><div class="carta"><div id="cal"></div><div class="legenda"><span><i style="background:#d5d0c8"></i>Libero</span><span><i style="background:var(--cat)"></i>Scelto da te</span></div><div class="ore" id="ore" aria-live="polite"></div></div></div>
+<div class="passo p2"><h2 class="quando">Quando?</h2><div class="carta"><div id="cal"></div><div class="legenda"><span><i style="background:#d5d0c8"></i>Libero</span><span><i style="background:var(--cat)"></i>Scelto da te</span></div><div class="ore" id="ore" aria-live="polite"></div></div></div>
 <fieldset class="passo p3 riepilogo"><legend>Il tuo appuntamento</legend><div class="scelta" id="scelta"></div>
 <label class="campo"><span>Nome e cognome</span><input name="nome" autocomplete="name" maxlength="80" required></label>
 <label class="campo"><span>Telefono</span><input name="telefono" type="tel" autocomplete="tel" maxlength="25" required></label>
